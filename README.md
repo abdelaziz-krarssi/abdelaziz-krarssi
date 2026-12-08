@@ -1,31 +1,75 @@
-# Abdelaziz Krarssi
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Abdelaziz%20Krarssi&fontSize=42&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=Cybers%C3%A9curit%C3%A9%20%C2%B7%20S%C3%A9curit%C3%A9%20web%20%C2%B7%20SOC&descAlignY=58&descSize=18" width="100%" alt="banner"/>
 
-Étudiant ingénieur en cybersécurité à l'ENSA Oujda (Maroc). À la recherche d'un PFE 2027 en sécurité offensive, sécurité applicative ou SOC.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=%C3%89tudiant+ing%C3%A9nieur+en+cybers%C3%A9curit%C3%A9+%40+ENSA+Oujda;S%C3%A9curit%C3%A9+des+applications+web+(OWASP+Top+10);D%C3%A9tection+%26+analyse+d'alertes+(SOC%2FSIEM);Labs+autoris%C3%A9s+uniquement" alt="Typing SVG"/>
+</p>
 
-## Domaines
+<p align="center">
+  <img src="https://img.shields.io/badge/ENSA-Oujda-161b22?style=for-the-badge&logo=googlescholar&logoColor=58a6ff" alt="ENSA Oujda"/>
+  <img src="https://img.shields.io/badge/Maroc-Oujda-161b22?style=for-the-badge&logo=googlemaps&logoColor=3fb950" alt="Oujda, Maroc"/>
+  <img src="https://img.shields.io/badge/Recherche-PFE%202027-161b22?style=for-the-badge&logo=target&logoColor=f0883e" alt="PFE 2027"/>
+</p>
 
-- Sécurité des applications web (OWASP Top 10 : injection, XSS, contrôle d'accès)
-- Détection et analyse d'alertes (SIEM, journaux)
-- Automatisation en Python et Bash
+## 👋 À propos
 
-## Pratique (labs autorisés uniquement)
+```yaml
+nom: Abdelaziz Krarssi
+role: Étudiant ingénieur en cybersécurité
+ecole: ENSA Oujda (Maroc)
+interets:
+  - Sécurité des applications web
+  - Détection et analyse d'alertes (SOC)
+  - Automatisation en Python et Bash
+je_cherche: PFE 2027 en sécurité offensive, sécurité applicative ou SOC
+ethique: labs autorisés uniquement, approche défensive et pédagogique
+```
 
-PortSwigger Academy, TryHackMe, HackTheBox. Je documente chaque lab avec la cause, l'impact, la correction et la vérification.
+## 🛠️ Outils
 
-## Projets (en construction)
+<p>
+  <img src="https://img.shields.io/badge/Burp_Suite-161b22?style=flat-square&logo=burpsuite&logoColor=f0883e" alt="Burp Suite"/>
+  <img src="https://img.shields.io/badge/Nmap-161b22?style=flat-square&logo=nmap&logoColor=58a6ff" alt="Nmap"/>
+  <img src="https://img.shields.io/badge/Wireshark-161b22?style=flat-square&logo=wireshark&logoColor=58a6ff" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=d29922" alt="Python"/>
+  <img src="https://img.shields.io/badge/Bash-161b22?style=flat-square&logo=gnubash&logoColor=3fb950" alt="Bash"/>
+  <img src="https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=e6edf3" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=f85149" alt="Git"/>
+</p>
 
-- [portswigger-writeups](https://github.com/abdelaziz-krarssi/portswigger-writeups)
-- [soc-lab-detection](https://github.com/abdelaziz-krarssi/soc-lab-detection)
-- [python-security-tools](https://github.com/abdelaziz-krarssi/python-security-tools)
+## 🧪 Pratique (labs autorisés uniquement)
 
-## Outils
+<p>
+  <img src="https://img.shields.io/badge/PortSwigger_Academy-161b22?style=flat-square&logo=portswigger&logoColor=f0883e" alt="PortSwigger"/>
+  <img src="https://img.shields.io/badge/TryHackMe-161b22?style=flat-square&logo=tryhackme&logoColor=f85149" alt="TryHackMe"/>
+  <img src="https://img.shields.io/badge/Hack_The_Box-161b22?style=flat-square&logo=hackthebox&logoColor=3fb950" alt="Hack The Box"/>
+</p>
 
-Burp Suite, nmap, Wireshark, Python, Bash, Linux
+Je documente chaque lab avec la **cause**, l'**impact**, la **correction** et la **vérification**.
 
-## Éthique
+## 🚀 Projets (en construction)
 
-Je ne teste que ce qui est autorisé et je documente chaque constat pour que la correction soit claire.
+| Dépôt | Contenu prévu |
+|---|---|
+| 📝 [portswigger-writeups](https://github.com/abdelaziz-krarssi/portswigger-writeups) | Write-ups de labs PortSwigger : cause, impact, correction, vérification |
+| 🛡️ [soc-lab-detection](https://github.com/abdelaziz-krarssi/soc-lab-detection) | Détection et analyse d'alertes dans un lab SOC |
+| 🐍 [python-security-tools](https://github.com/abdelaziz-krarssi/python-security-tools) | Petits outils Python pour la sécurité défensive |
 
-## Contact
+> Ces dépôts sont posés et se remplissent au fil de mes labs. Rien n'y est publié sans que je l'aie réellement fait.
 
-[LinkedIn](https://www.linkedin.com/in/abdelaziz-krarssi-6207a4252/)
+## 🎯 En ce moment
+
+- [ ] Publier mon premier write-up PortSwigger
+- [ ] Monter un petit lab de détection (journaux et alertes)
+- [ ] Ranger mes scripts Python de sécurité défensive
+
+## ⚖️ Éthique
+
+Je ne teste que ce qui est autorisé (labs, plateformes d'entraînement, périmètres accordés) et je documente chaque constat pour que la correction soit claire.
+
+## 📫 Me contacter
+
+<p>
+  <a href="https://www.linkedin.com/in/abdelaziz-krarssi-6207a4252/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn"/></a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=100&section=footer" width="100%" alt="footer"/>
