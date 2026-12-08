@@ -46,21 +46,24 @@ ethique: labs autorisés uniquement, approche défensive et pédagogique
 
 Je documente chaque lab avec la **cause**, l'**impact**, la **correction** et la **vérification**.
 
-## 🚀 Projets (en construction)
+## 🚀 Projets
 
-| Dépôt | Contenu prévu |
-|---|---|
-| 📝 [portswigger-writeups](https://github.com/abdelaziz-krarssi/portswigger-writeups) | Write-ups de labs PortSwigger : cause, impact, correction, vérification |
-| 🛡️ [soc-lab-detection](https://github.com/abdelaziz-krarssi/soc-lab-detection) | Détection et analyse d'alertes dans un lab SOC |
-| 🐍 [python-security-tools](https://github.com/abdelaziz-krarssi/python-security-tools) | Petits outils Python pour la sécurité défensive |
+| Dépôt | Statut | Contenu |
+|---|---|---|
+| 🐍 [python-security-tools](https://github.com/abdelaziz-krarssi/python-security-tools) | ✅ v1 publiée | Scanner web défensif en Python : en-têtes de sécurité, cookies, indices XSS/SQLi, tests inclus |
+| 🧪 [network-pentest-lab](https://github.com/abdelaziz-krarssi/network-pentest-lab) | ✅ publié | Lab Docker local (DVWA, Juice Shop, Metasploitable2) + méthodologie et modèle de compte rendu |
+| 📝 [portswigger-writeups](https://github.com/abdelaziz-krarssi/portswigger-writeups) | 🚧 en construction | Write-ups de labs PortSwigger : cause, impact, correction, vérification |
+| 🛡️ [soc-lab-detection](https://github.com/abdelaziz-krarssi/soc-lab-detection) | 🚧 en construction | Détection et analyse d'alertes dans un lab SOC |
 
-> Ces dépôts sont posés et se remplissent au fil de mes labs. Rien n'y est publié sans que je l'aie réellement fait.
+> Les dépôts « en construction » se remplissent au fil de mes labs. Je ne publie que ce que j'ai réellement fait.
 
 ## 🎯 En ce moment
 
 - [ ] Publier mon premier write-up PortSwigger
+- [ ] Réaliser une session complète dans le lab pentest et rédiger le compte rendu
 - [ ] Monter un petit lab de détection (journaux et alertes)
-- [ ] Ranger mes scripts Python de sécurité défensive
+- [x] Préparer un lab pentest local reproductible (Docker)
+- [x] Écrire un scanner web défensif en Python (v1)
 
 ## ⚖️ Éthique
 
