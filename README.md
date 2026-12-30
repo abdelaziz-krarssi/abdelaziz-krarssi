@@ -53,6 +53,7 @@ Je documente chaque lab avec la **cause**, l'**impact**, la **correction** et la
 | 🐍 [python-security-tools](https://github.com/abdelaziz-krarssi/python-security-tools) | ✅ v1 publiée | Scanner web défensif en Python : en-têtes de sécurité, cookies, indices XSS/SQLi, tests inclus |
 | 🧪 [network-pentest-lab](https://github.com/abdelaziz-krarssi/network-pentest-lab) | ✅ publié | Lab Docker local (DVWA, Juice Shop, Metasploitable2) + méthodologie et modèle de compte rendu |
 | 📝 [portswigger-writeups](https://github.com/abdelaziz-krarssi/portswigger-writeups) | 🚧 en construction | Write-ups de labs PortSwigger : cause, impact, correction, vérification |
+| 🎯 [tryhackme-writeups](https://github.com/abdelaziz-krarssi/tryhackme-writeups) | 🚧 en cours | Write-ups de salles TryHackMe : énumération, exploitation sur lab autorisé, mapping MITRE ATT&CK |
 | 🛡️ [soc-lab-detection](https://github.com/abdelaziz-krarssi/soc-lab-detection) | 🚧 en construction | Détection et analyse d'alertes dans un lab SOC |
 
 > Les dépôts « en construction » se remplissent au fil de mes labs. Je ne publie que ce que j'ai réellement fait.
@@ -64,6 +65,7 @@ Je documente chaque lab avec la **cause**, l'**impact**, la **correction** et la
 - [ ] Monter un petit lab de détection (journaux et alertes)
 - [x] Préparer un lab pentest local reproductible (Docker)
 - [x] Écrire un scanner web défensif en Python (v1)
+- [x] Rédiger mon premier write-up TryHackMe (Overpass)
 
 ## ⚖️ Éthique
 
